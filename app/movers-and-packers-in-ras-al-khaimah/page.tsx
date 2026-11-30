@@ -323,7 +323,9 @@ export default function RasAlKhaimahPage() {
                 <td>Full-day plan</td>
               </tr>
               <tr>
-                <td>Ajman or UAQ to RAK City</td>
+                <td>
+                  Ajman or <Link href="/movers-and-packers-in-umm-al-quwain/">UAQ</Link> to RAK City
+                </td>
                 <td>Shorter route, flexible timing</td>
                 <td>Same-day options</td>
               </tr>

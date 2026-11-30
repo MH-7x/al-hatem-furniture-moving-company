@@ -292,8 +292,8 @@ export default function AjmanPage() {
           Sharjah,{" "}
           <Link href="/movers-and-packers-in-abu-dhabi/">Abu Dhabi</Link>, Ras
           Al Khaimah, Fujairah,{" "}
-          <Link href="/movers-and-packers-in-al-ain/">Al Ain</Link>, and Umm Al
-          Quwain, planning routes according to distance, traffic conditions, and
+          <Link href="/movers-and-packers-in-al-ain/">Al Ain</Link>, and{" "}
+          <Link href="/movers-and-packers-in-umm-al-quwain/">Umm Al Quwain</Link>, planning routes according to distance, traffic conditions, and
           customer schedules.
         </p>
         <div className="not-prose">

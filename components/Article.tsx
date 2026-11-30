@@ -11,6 +11,8 @@ type Props = {
   title: ReactNode;
   tone?: "white" | "neutral";
   banner?: ReactNode;
+  /** Full-width block under the section content, e.g. a table. */
+  footer?: ReactNode;
   children: ReactNode;
 };
 
@@ -40,7 +42,7 @@ function decorate(n: ReactNode, key: number): ReactNode {
   return isValidElement(n) ? cloneElement(n, { key }) : n;
 }
 
-export function ArticleSection({ id, title, tone = "white", banner, children }: Props) {
+export function ArticleSection({ id, title, tone = "white", banner, footer, children }: Props) {
   const nodes = flatten(children);
   const firstH3 = nodes.findIndex(isH3);
   const h3Count = nodes.filter(isH3).length;
@@ -59,6 +61,7 @@ export function ArticleSection({ id, title, tone = "white", banner, children }: 
           </h2>
           <div className="rich min-w-0 max-w-[46rem]">{nodes.map(decorate)}</div>
         </div>
+        {footer && <div className="mt-10">{footer}</div>}
       </Section>
     );
   }
@@ -124,6 +127,8 @@ export function ArticleSection({ id, title, tone = "white", banner, children }: 
       {trailing.length > 0 && (
         <div className="mt-6 grid gap-5">{trailing.map(decorate)}</div>
       )}
+
+      {footer && <div className="mt-8">{footer}</div>}
     </Section>
   );
 }

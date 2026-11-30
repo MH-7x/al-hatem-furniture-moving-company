@@ -63,6 +63,7 @@ export const SERVICE_LINKS = [
   },
   { href: "/storage-solutions-in-dubai/", label: "Storage Solutions in Dubai" },
   { href: "/cargo-services-in-dubai/", label: "Cargo Services in Dubai" },
+  { href: "/affordable-movers-in-dubai/", label: "Affordable Movers in Dubai" },
 ] as const;
 
 export const DUBAI_AREA_LINKS = [
@@ -164,6 +165,11 @@ export const EMIRATE_LINKS = [
     href: "/movers-and-packers-in-fujairah/",
     label: "Movers and Packers in Fujairah",
     short: "Fujairah",
+  },
+  {
+    href: "/movers-and-packers-in-umm-al-quwain/",
+    label: "Movers and Packers in Umm Al Quwain",
+    short: "Umm Al Quwain",
   },
 ] as const;
 

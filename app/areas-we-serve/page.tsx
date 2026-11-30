@@ -35,7 +35,7 @@ const faqs = [
   ],
   [
     "Do you move between emirates?",
-    "Yes. We handle moves between Dubai, Abu Dhabi, Sharjah, Ajman, Al Ain, Ras Al Khaimah and Fujairah, including packing, loading, transport and unloading.",
+    "Yes. We handle moves between Dubai, Abu Dhabi, Sharjah, Ajman, Al Ain, Umm Al Quwain, Ras Al Khaimah and Fujairah, including packing, loading, transport and unloading.",
   ],
   [
     "Do I need a permit or lift booking from my building?",
@@ -330,6 +330,17 @@ export default function AreasWeServePage() {
             linkText="View Fujairah Movers"
           >
             <p>Home, villa, apartment and office moving with professional packing and safe transport.</p>
+          </ServiceCard>
+          <ServiceCard
+            icon={MapPin}
+            title="Movers and Packers in Umm Al Quwain"
+            href="/movers-and-packers-in-umm-al-quwain/"
+            linkText="View Umm Al Quwain Movers"
+          >
+            <p>
+              Villa, apartment and office moving across Umm Al Quwain, plus moves between UAQ and
+              Dubai, Sharjah and Ajman.
+            </p>
           </ServiceCard>
         </CardGrid>
       </Section>

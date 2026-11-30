@@ -24,6 +24,8 @@ type Props = {
   closing?: ReactNode;
   faqNote?: ReactNode;
   after?: ReactNode;
+  /** Hero buttons. Defaults to the quote and call buttons. */
+  actions?: ReactNode;
   reviews?: boolean;
   children: ReactNode;
 };
@@ -41,6 +43,7 @@ export function LocationLayout({
   closing,
   faqNote,
   after,
+  actions,
   reviews,
   children,
 }: Props) {
@@ -78,14 +81,16 @@ export function LocationLayout({
           ) : undefined
         }
         actions={
-          <>
-            <Button href={BUSINESS.whatsappQuoteHref} size="lg">
-              Get a Free Moving Quote
-            </Button>
-            <Button href={BUSINESS.phoneHref} variant="secondary" size="lg">
-              Call Now
-            </Button>
-          </>
+          actions ?? (
+            <>
+              <Button href={BUSINESS.whatsappQuoteHref} size="lg">
+                Get a Free Moving Quote
+              </Button>
+              <Button href={BUSINESS.phoneHref} variant="secondary" size="lg">
+                Call Now
+              </Button>
+            </>
+          )
         }
       >
         {intro}

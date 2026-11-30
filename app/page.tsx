@@ -967,7 +967,8 @@ export default function HomePage() {
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           <FeatureCard title="Studio Apartment Moving Costs">
             <p>
-              Studio moves are generally the most affordable option because they
+              Studio moves are generally the{" "}
+              <Link href="/affordable-movers-in-dubai/">most affordable option</Link> because they
               involve fewer items and shorter moving times. A typical studio
               move in Dubai falls between AED 700–1,200, including a crew,
               truck, and standard packing materials. Very basic ‘starting from’

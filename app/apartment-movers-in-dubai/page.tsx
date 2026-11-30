@@ -657,7 +657,8 @@ export default function ApartmentMoversPage() {
           <FeatureCard title="Studio Apartment Moving Costs">
             <p>
               Studio apartment moves generally require fewer movers, less packing material, and
-              less transportation space, making them one of the most affordable relocation options.
+              less transportation space, making them one of the{" "}
+              <Link href="/affordable-movers-in-dubai/">most affordable relocation options</Link>.
               A studio move, transport only, typically costs AED 700–1,200, and with full packing
               AED 1,000–1,600. A studio move typically needs 2 movers and 3–4 hours. Packing a
               studio separately costs AED 300–500 in market listings. Starting floors from AED

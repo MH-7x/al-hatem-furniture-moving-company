@@ -353,7 +353,7 @@ export default function AboutPage() {
                   Ras Al Khaimah
                 </Link>
                 . <Link href="/movers-and-packers-in-fujairah/">Fujairah</Link>.
-                Umm Al Quwain.
+                <Link href="/movers-and-packers-in-umm-al-quwain/">Umm Al Quwain</Link>.
               </p>
               <p>
                 Whether the move is across town or across emirates, we can help

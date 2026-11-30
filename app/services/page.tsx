@@ -86,6 +86,10 @@ export default function ServicesPage() {
           over 12,000 jobs. Every move is planned around the property, the date and the items going
           into the truck.
         </p>
+        <p>
+          Moving on a budget? See our{" "}
+          <Link href="/affordable-movers-in-dubai/">affordable movers in Dubai</Link>.
+        </p>
         <div className="pt-2">
           <OpenCallBox tone="light" />
         </div>
@@ -290,8 +294,8 @@ export default function ServicesPage() {
                 </li>
                 <li>
                   <Link href="/movers-and-packers-in-fujairah/">Fujairah</Link>,{" "}
-                  <Link href="/movers-and-packers-in-ras-al-khaimah/">Ras Al Khaimah</Link> and Umm
-                  Al Quwain
+                  <Link href="/movers-and-packers-in-ras-al-khaimah/">Ras Al Khaimah</Link> and{" "}
+                  <Link href="/movers-and-packers-in-umm-al-quwain/">Umm Al Quwain</Link>
                 </li>
               </ul>
             </div>

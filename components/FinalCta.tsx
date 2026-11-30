@@ -5,7 +5,7 @@ import { Section } from "./Section";
 import { WhatsAppIcon } from "./icons";
 import { BUSINESS } from "@/lib/constants";
 
-type CtaKind = "quote" | "call" | "whatsapp" | "email";
+type CtaKind = "quote" | "call" | "whatsapp" | "email" | "contact";
 
 export type CtaAction = { kind: CtaKind; label: string };
 
@@ -22,6 +22,13 @@ function ActionButton({ kind, label }: CtaAction) {
   if (kind === "quote") {
     return (
       <Button href={BUSINESS.whatsappQuoteHref} {...common}>
+        {label}
+      </Button>
+    );
+  }
+  if (kind === "contact") {
+    return (
+      <Button href="/contacts/" variant="outline-light" {...common}>
         {label}
       </Button>
     );

@@ -14,23 +14,23 @@ type PageMeta = { lastModified: string; image: string };
 const PAGES: Record<string, PageMeta> = {
   // ── Core pages ──
   "/": {
-    lastModified: "2026-11-22",
+    lastModified: "2026-11-30",
     image: "/images/home/al-hatem-movers-dubai-villa-move.webp",
   },
   "/services/": {
-    lastModified: "2026-11-24",
+    lastModified: "2026-11-30",
     image: "/images/services/moving-and-packing-services-dubai.webp",
   },
   "/areas-we-serve/": {
-    lastModified: "2026-11-22",
+    lastModified: "2026-11-30",
     image: "/images/global/uae-moving-service-coverage.webp",
   },
   "/about/": {
-    lastModified: "2026-11-24",
+    lastModified: "2026-11-30",
     image: "/images/global/al-hatem-movers-team-and-truck-uae.webp",
   },
   "/contacts/": {
-    lastModified: "2026-11-24",
+    lastModified: "2026-11-30",
     image: "/images/global/al-hatem-movers-team-and-truck-uae.webp",
   },
   "/privacy-policy/": {
@@ -49,7 +49,7 @@ const PAGES: Record<string, PageMeta> = {
     image: "/images/villa-movers-in-dubai/villa-movers-dubai-crew-at-work.webp",
   },
   "/apartment-movers-in-dubai/": {
-    lastModified: "2026-11-22",
+    lastModified: "2026-11-30",
     image:
       "/images/apartment-movers-in-dubai/apartment-movers-dubai-high-rise-move.webp",
   },
@@ -75,6 +75,12 @@ const PAGES: Record<string, PageMeta> = {
   "/cargo-services-in-dubai/": {
     lastModified: "2026-11-22",
     image: "/images/cargo-services-in-dubai/cargo-services-dubai-hero.webp",
+  },
+
+  "/affordable-movers-in-dubai/": {
+    lastModified: "2026-11-30",
+    image:
+      "/images/affordable-movers-in-dubai/affordable-movers-dubai-crew-and-truck.webp",
   },
 
   // ── Dubai areas ──
@@ -141,15 +147,15 @@ const PAGES: Record<string, PageMeta> = {
     image: "/images/movers-and-packers-in-sharjah/movers-packers-sharjah.webp",
   },
   "/movers-and-packers-in-ajman/": {
-    lastModified: "2026-11-22",
+    lastModified: "2026-11-30",
     image: "/images/movers-and-packers-in-ajman/movers-packers-ajman.webp",
   },
   "/movers-and-packers-in-al-ain/": {
-    lastModified: "2026-11-22",
+    lastModified: "2026-11-30",
     image: "/images/movers-and-packers-in-al-ain/movers-packers-al-ain.webp",
   },
   "/movers-and-packers-in-ras-al-khaimah/": {
-    lastModified: "2026-11-22",
+    lastModified: "2026-11-30",
     image:
       "/images/movers-and-packers-in-ras-al-khaimah/movers-packers-ras-al-khaimah.webp",
   },
@@ -157,6 +163,11 @@ const PAGES: Record<string, PageMeta> = {
     lastModified: "2026-11-22",
     image:
       "/images/movers-and-packers-in-fujairah/movers-packers-fujairah.webp",
+  },
+  "/movers-and-packers-in-umm-al-quwain/": {
+    lastModified: "2026-11-30",
+    image:
+      "/images/movers-and-packers-in-umm-al-quwain/movers-packers-umm-al-quwain.webp",
   },
 };
 

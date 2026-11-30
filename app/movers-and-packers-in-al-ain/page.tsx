@@ -694,7 +694,7 @@ export default function AlAinPage() {
         </p>
         <h3>Al Ain to Umm Al Quwain</h3>
         <p>
-          Moving from Al Ain to Umm Al Quwain requires the same basic preparation as other northern-emirate
+          Moving from Al Ain to <Link href="/movers-and-packers-in-umm-al-quwain/">Umm Al Quwain</Link> requires the same basic preparation as other northern-emirate
           relocations, but the longer journey makes an accurate inventory even more useful.
         </p>
         <p>

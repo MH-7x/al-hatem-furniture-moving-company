@@ -37,6 +37,7 @@ const serviceOffers = [
   ],
   ["storage-solutions-in-dubai", "Storage Solutions in Dubai"],
   ["cargo-services-in-dubai", "Cargo Services in Dubai"],
+  ["affordable-movers-in-dubai", "Affordable Movers in Dubai"],
 ] as const;
 
 export function rootSchema() {

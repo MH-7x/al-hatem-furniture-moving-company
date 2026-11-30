@@ -301,7 +301,8 @@ export default function ContactsPage() {
                 <Link href="/movers-and-packers-in-abu-dhabi/">Abu Dhabi</Link>,{" "}
                 <Link href="/movers-and-packers-in-al-ain/">Al Ain</Link>,{" "}
                 <Link href="/movers-and-packers-in-sharjah/">Sharjah</Link>,{" "}
-                <Link href="/movers-and-packers-in-ajman/">Ajman</Link>, Umm Al Quwain,{" "}
+                <Link href="/movers-and-packers-in-ajman/">Ajman</Link>,{" "}
+                <Link href="/movers-and-packers-in-umm-al-quwain/">Umm Al Quwain</Link>,{" "}
                 <Link href="/movers-and-packers-in-ras-al-khaimah/">Ras Al Khaimah</Link> and{" "}
                 <Link href="/movers-and-packers-in-fujairah/">Fujairah</Link>.
               </p>
