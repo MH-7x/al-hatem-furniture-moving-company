@@ -4,7 +4,7 @@ Official website of **Al Hatem Furniture Moving Company** (شركة الحاتم
 
 - **Phone / WhatsApp:** [+971 56 626 4074](tel:+971566264074)
 - **Email:** alhatemfurnituremovingcompany@gmail.com
-- **Office:** Office No. 402, NH Collection Dubai The Palm, Al Naghal, Palm Jumeirah (Nakhlat Jumeira), Dubai, UAE
+- **Office:** Office No. 402, Dubai The Palm - Al Naghal - The Palm Jumeirah - Dubai
 - **Hours:** Open 24 hours, 7 days a week
 - **Free quote:** by phone, WhatsApp or the online quote form on the site
 

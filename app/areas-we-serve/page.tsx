@@ -51,7 +51,7 @@ const faqs = [
   ],
   [
     "Where is your office?",
-    "Our office is at Office No. 402, NH Collection Dubai The Palm, Al Naghal, Palm Jumeirah (Nakhlat Jumeira), Dubai, UAE.",
+    `Our office is at ${BUSINESS.addressFull}.`,
   ],
 ] as const;
 
@@ -433,8 +433,7 @@ export default function AreasWeServePage() {
             <h2 id="areas-office-title">Visit Our Office on Palm Jumeirah</h2>
             <address className="mt-5 not-italic">
               <p>
-                Al Hatem Furniture Moving Company, Office No. 402, NH Collection Dubai The Palm, Al
-                Naghal, Palm Jumeirah (Nakhlat Jumeira), Dubai, UAE. Open 24 hours, 7 days a week.
+                Al Hatem Furniture Moving Company, {BUSINESS.addressFull}. Open 24 hours, 7 days a week.
               </p>
             </address>
           </div>

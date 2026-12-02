@@ -1519,9 +1519,7 @@ export default function HomePage() {
             </h2>
             <address className="mt-5 not-italic">
               <p>
-                Al Hatem Furniture Moving Company, Office No. 402, NH Collection
-                Dubai The Palm, Al Naghal, Palm Jumeirah (Nakhlat Jumeira),
-                Dubai, UAE
+                Al Hatem Furniture Moving Company, {BUSINESS.addressFull}
               </p>
               <p className="mt-3">
                 Call or WhatsApp:{" "}

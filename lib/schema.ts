@@ -13,7 +13,7 @@ const days = [
 const address = {
   "@type": "PostalAddress",
   streetAddress:
-    "Office No. 402, NH Collection Dubai The Palm, Al Naghal, Palm Jumeirah",
+    "Office No. 402, Dubai The Palm - Al Naghal - The Palm Jumeirah",
   addressLocality: "Dubai",
   addressRegion: "Dubai",
   addressCountry: "AE",

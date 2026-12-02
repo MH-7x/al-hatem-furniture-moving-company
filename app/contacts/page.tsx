@@ -350,8 +350,7 @@ export default function ContactsPage() {
           <div>
             <h2 id="contacts-map-title">Find Us on the Map</h2>
             <p className="mt-5">
-              Al Hatem Furniture Moving Company, Office No. 402, NH Collection Dubai The Palm, Al
-              Naghal, Palm Jumeirah (Nakhlat Jumeira), Dubai, United Arab Emirates.
+              Al Hatem Furniture Moving Company, {BUSINESS.addressFull}.
             </p>
             <div className="mt-6">
               <Button href={BUSINESS.mapsHref} variant="secondary">

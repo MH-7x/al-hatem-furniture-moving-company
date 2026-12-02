@@ -21,9 +21,7 @@ export const BUSINESS = {
   email: "alhatemfurnituremovingcompany@gmail.com",
   emailHref: "mailto:alhatemfurnituremovingcompany@gmail.com",
   addressFull:
-    "Office No. 402, NH Collection Dubai The Palm, Al Naghal, Palm Jumeirah (Nakhlat Jumeira), Dubai, United Arab Emirates",
-  addressShort:
-    "Office No. 402, NH Collection Dubai The Palm, Palm Jumeirah, Dubai",
+    "Office No. 402, Dubai The Palm - Al Naghal - The Palm Jumeirah - Dubai",
   mapsHref: "https://maps.google.com/?cid=2687589740048274286",
   reviewsHref:
     "https://search.google.com/local/reviews?placeid=ChIJKUr3GoxrXz4RbtOPDaE8TCU",
