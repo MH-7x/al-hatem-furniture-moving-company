@@ -9,7 +9,13 @@ type Args = {
   imageAlt: string;
 };
 
-export function buildMetadata({ title, description, path, image, imageAlt }: Args): Metadata {
+export function buildMetadata({
+  title,
+  description,
+  path,
+  image,
+  imageAlt,
+}: Args): Metadata {
   return {
     title,
     description,
@@ -22,6 +28,8 @@ export function buildMetadata({ title, description, path, image, imageAlt }: Arg
       description,
       url: path,
       images: [{ url: image, alt: imageAlt }],
+      countryName: "United Arab Emirates",
+      phoneNumbers: [BUSINESS.phoneLocal],
     },
   };
 }

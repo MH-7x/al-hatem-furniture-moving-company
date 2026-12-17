@@ -1,0 +1,200 @@
+/* The quotation as the customer receives it. Fixed A4 width (794px at 96dpi)
+   so the preview and the PDF are the same thing. Public Sans only; the
+   Arabic name uses its own face. Yellow appears once: behind the total. */
+
+.qd-page {
+  width: 794px;
+  min-height: 1122px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  padding: 48px 52px 36px;
+  background: #fff;
+  color: #3a3a3a;
+  font-family: var(--font-public-sans), ui-sans-serif, system-ui, sans-serif;
+  font-size: 14.5px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums lining-nums;
+  text-align: left;
+}
+
+.qd-page * {
+  box-sizing: border-box;
+}
+
+.qd-muted {
+  color: #5c5c5c;
+  font-size: 12.5px;
+}
+
+.qd-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.qd-logo {
+  height: 44px;
+  width: auto;
+}
+
+.qd-meta {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 3px 18px;
+  margin: 0;
+  font-size: 13.5px;
+}
+
+.qd-meta dt {
+  color: #5c5c5c;
+}
+
+.qd-meta dd {
+  margin: 0;
+  font-weight: 600;
+  color: #000;
+  text-align: right;
+}
+
+.qd-for {
+  margin-top: 36px;
+}
+
+.qd-for strong {
+  font-weight: 600;
+  color: #000;
+}
+
+.qd-route {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 64px minmax(0, 1fr);
+  align-items: center;
+  margin-top: 16px;
+  padding: 22px 0;
+  border-top: 2px solid #000;
+}
+
+.qd-route-end--to {
+  text-align: right;
+}
+
+.qd-place {
+  margin: 3px 0 4px;
+  font-size: 28px;
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: #000;
+  overflow-wrap: anywhere;
+}
+
+.qd-route-line {
+  display: block;
+  margin: 0 auto;
+}
+
+.qd-day {
+  padding: 12px 0 24px;
+  border-top: 1px solid #e3e3e3;
+}
+
+.qd-day strong {
+  font-weight: 600;
+  color: #000;
+}
+
+.qd-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.qd-table th {
+  padding: 0 0 9px;
+  border-bottom: 1px solid #000;
+  font-weight: 500;
+  font-size: 12.5px;
+  color: #5c5c5c;
+  text-align: left;
+}
+
+.qd-table td {
+  padding: 13px 0;
+  border-bottom: 1px solid #e3e3e3;
+  vertical-align: top;
+}
+
+.qd-table .qd-num {
+  text-align: right;
+  white-space: nowrap;
+  padding-left: 16px;
+}
+
+.qd-table .qd-qty {
+  width: 48px;
+  color: #5c5c5c;
+}
+
+.qd-table .qd-desc {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.qd-table .qd-amount {
+  font-weight: 600;
+  color: #000;
+}
+
+.qd-total {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.qd-total-figure {
+  padding: 11px 17px;
+  border-radius: 2px;
+  background: #ffdc39;
+  color: #000;
+  font-size: 30px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.qd-notes {
+  max-width: 66%;
+  margin-top: 28px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.qd-notes strong {
+  font-weight: 600;
+  color: #000;
+}
+
+.qd-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid #e3e3e3;
+  font-size: 12.5px;
+  color: #5c5c5c;
+}
+
+.qd-spacer {
+  flex: 1;
+  min-height: 36px;
+}
+
+.qd-arabic {
+  direction: rtl;
+  font-size: 15px;
+  color: #3a3a3a;
+}

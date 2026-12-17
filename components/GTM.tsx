@@ -2,10 +2,16 @@
 "use client";
 
 import Script from "next/script";
+import { usePathname } from "next/navigation";
+import { QUOTE_TOOL_SLUG } from "@/lib/quote/path";
 
 const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "GTM-K5DWVBX4";
 
 const GTM: React.FC = () => {
+  const pathname = usePathname();
+  // The private quote builder must not report to analytics.
+  if (pathname?.startsWith(`/${QUOTE_TOOL_SLUG}`)) return null;
+
   return (
     <>
       {/* Google Tag Manager Script */}
